@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WS Funcional: planos 2027</title>
+<meta name="claude:search" content="Landing page da WS Funcional, treino funcional em grupo e ao ar livre. Mostra os planos e valores de 2027, os horários, o local dos treinos, fotos das turmas e botões que abrem a conversa no WhatsApp. Visual em preto, azul e branco, com letras pesadas inclinadas como as do logo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;1,800;1,900&display=swap">
+<style>
+:root{--preto:#000;--azul:#0fa8df;--branco:#fff;--gut:clamp(20px,5vw,72px);color-scheme:only dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--preto);color:var(--branco);font:500 17px/1.55 Montserrat,"Avenir Next",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-style:italic;font-weight:900;letter-spacing:-.025em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(34px,5.4vw,68px)}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{max-width:1240px;margin:auto;padding-inline:var(--gut)}
+
+/* botão com a inclinação do # */
+.btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;min-height:54px;padding:0 30px;margin-inline:6px;font-weight:700;text-decoration:none;color:#000}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--azul);transform:skewX(-14deg);transition:background .15s}
+.btn:hover::before{background:#fff}
+
+.topo{display:flex;align-items:center;justify-content:space-between;padding-block:20px}
+.topo img{width:clamp(126px,14vw,170px);height:auto}
+.topo a:last-child{font-weight:700;padding:12px 0;text-underline-offset:6px;text-decoration-color:var(--azul);text-decoration-thickness:3px}
+
+.hero .wrap{padding-block:clamp(16px,3vw,36px) clamp(28px,3.4vw,48px);display:grid;gap:26px}
+h1{font-size:clamp(43px,9.3vw,124px);line-height:.94;letter-spacing:-.04em}
+h1 span{display:block}
+.intro{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.intro p{max-width:56ch}
+.foto{width:100%;height:auto;aspect-ratio:2.9;object-fit:cover;object-position:50% 62%}
+
+.planos{background:var(--azul);color:#000;padding-block:clamp(60px,8vw,112px)}
+.planos header{display:grid;gap:14px;margin-bottom:40px}
+.lista{list-style:none;margin:0;padding:0 14px;display:grid;gap:14px}
+.lista li{position:relative;isolation:isolate;color:#fff;display:grid;grid-template-columns:1.25fr 1fr auto;gap:8px 32px;align-items:center;padding:24px 44px}
+.lista li::before{content:"";position:absolute;inset:0;z-index:-1;background:#000;transform:skewX(-14deg)}
+.lista h3{font-size:clamp(23px,2.7vw,34px);line-height:1.1}
+.lista p{margin-top:4px}
+.dias{display:flex;gap:12px;font-weight:700;font-size:15px}
+.dias span{position:relative;isolation:isolate;padding:7px 13px}
+.dias span::before{content:"";position:absolute;inset:0;z-index:-1;transform:skewX(-14deg);background:var(--azul)}
+.dias .sim{color:#000}
+.dias .nao{color:#a6a6a6}
+.dias .nao::before{background:none;border:1px solid #666}
+.valor{text-align:right;min-width:220px}
+.valor strong{display:block;font-style:italic;font-weight:900;font-size:clamp(36px,4.4vw,56px);line-height:1;letter-spacing:-.04em;white-space:nowrap}
+.valor small{display:block;font-size:15px;margin-top:6px}
+.lista .melhor{color:#000;padding-block:38px}
+.lista .melhor::before{background:#fff}
+.melhor .valor strong{font-size:clamp(48px,6.4vw,84px)}
+.fim{margin-top:36px;display:flex;flex-wrap:wrap;gap:20px 36px;align-items:center}
+.planos .btn{color:#fff}.planos .btn::before{background:#000}
+.planos .btn:hover{color:#000}.planos .btn:hover::before{background:#fff}
+
+.quero{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:6px;text-decoration-color:var(--azul);text-decoration-thickness:3px}
+
+.agenda{padding-block:clamp(60px,8vw,112px)}
+.agenda dl{margin:40px 0;display:grid;grid-template-columns:2fr 1fr;gap:32px}
+.agenda dt{font-weight:700;font-size:20px}
+.agenda dd{margin:8px 0 0;color:var(--azul);font-style:italic;font-weight:900;font-size:clamp(60px,11vw,148px);line-height:1;letter-spacing:-.04em;white-space:nowrap}
+.agenda dd span{font-size:.4em;color:#fff;letter-spacing:0}
+.local{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.local p{font-weight:700;font-size:clamp(20px,2.4vw,28px);line-height:1.3}
+
+.turma{background:#fff;color:#000;padding-top:clamp(60px,8vw,112px)}
+.turma header{display:grid;gap:14px;margin-bottom:36px}
+.turma header p{max-width:60ch}
+.pan img{width:100%;height:auto}
+.pan+.pan{margin-top:12px}
+.dica{display:none}
+
+.lema{padding-block:clamp(64px,8vw,120px)}
+.lema .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,7vw,100px);align-items:center}
+.lema .wrap>img{width:100%;max-width:460px;height:auto;margin:auto}
+.lema p{margin:20px 0 32px;max-width:46ch}
+footer{border-top:1px solid #333}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-block:28px}
+footer img{width:126px;height:auto}
+footer a{padding:12px 0}
+
+@media(max-width:760px){
+  h1{font-size:13.2vw}
+  .lista div:empty{display:none}
+    .foto{aspect-ratio:4/3;object-position:50% 72%}
+  .lista{padding:0 4px}
+  .lista li{grid-template-columns:1fr;padding:24px 28px;gap:16px}
+  .lista li::before{transform:skewX(-3deg)}
+  .agenda dl{grid-template-columns:1fr}
+  .valor{text-align:left;min-width:0}
+  .pan{overflow-x:auto;overscroll-behavior-x:contain}
+  .pan img{height:340px;width:auto;max-width:none}
+  .dica{display:block;padding-bottom:14px;font-size:15px}
+  .lema .wrap{grid-template-columns:1fr}
+  .lema .wrap>img{max-width:290px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn::before{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap topo">
+  <img src="logo.png" width="732" height="207" alt="WS Funcional">
+  <a href="#planos">Ver planos</a>
+</div>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1><span>Normalize o</span><span>desconforto</span></h1>
+    <div class="intro">
+      <p>Treino funcional em grupo, ao ar livre, às terças, quintas e sábados, no estacionamento do Fórum de Mangabeira. Em 2027, os planos começam em R$&nbsp;35 por mês, e a aula avulsa custa R$&nbsp;10.</p>
+      <a class="btn" href="#planos">Ver planos 2027</a>
+    </div>
+  </div>
+  <img class="foto" src="turma-mppb.jpg" width="2200" height="1100" alt="Turma da WS Funcional reunida ao ar livre depois do treino, com a bandeira da equipe na frente">
+</section>
+
+<section class="planos" id="planos">
+  <div class="wrap">
+    <header>
+      <h2>Planos e valores 2027</h2>
+      <p>Quanto mais dias você treina, menos paga por aula.</p>
+    </header>
+    <ul class="lista">
+      <li class="melhor">
+        <div><h3>3 dias por semana</h3><p>12 aulas por mês, o menor valor por aula</p><a class="quero" href="https://wa.me/5583987865507?text=Oi%21%20Quero%20o%20plano%20de%203%20dias%20por%20semana%20%28R%24%2080%29.">Quero este plano</a></div>
+        <div class="dias"><span class="sim">Ter</span><span class="sim">Qui</span><span class="sim">Sáb</span></div>
+        <div class="valor"><strong>R$ 80</strong><small>por mês, R$ 6,67 por aula</small></div>
+      </li>
+      <li>
+        <div><h3>Terça e quinta</h3><p>8 aulas por mês</p><a class="quero" href="https://wa.me/5583987865507?text=Oi%21%20Quero%20o%20plano%20de%20ter%C3%A7a%20e%20quinta%20%28R%24%2065%29.">Quero este plano</a></div>
+        <div class="dias"><span class="sim">Ter</span><span class="sim">Qui</span><span class="nao">Sáb</span></div>
+        <div class="valor"><strong>R$ 65</strong><small>por mês, R$ 8,13 por aula</small></div>
+      </li>
+      <li>
+        <div><h3>Sábados</h3><p>4 aulas por mês</p><a class="quero" href="https://wa.me/5583987865507?text=Oi%21%20Quero%20o%20plano%20de%20s%C3%A1bado%20%28R%24%2035%29.">Quero este plano</a></div>
+        <div class="dias"><span class="nao">Ter</span><span class="nao">Qui</span><span class="sim">Sáb</span></div>
+        <div class="valor"><strong>R$ 35</strong><small>por mês, R$ 8,75 por aula</small></div>
+      </li>
+      <li>
+        <div><h3>Avulso</h3><p>1 aula, sem mensalidade</p><a class="quero" href="https://wa.me/5583987865507?text=Oi%21%20Quero%20a%20aula%20avulsa%20%28R%24%2010%29.">Quero esta aula</a></div>
+        <div></div>
+        <div class="valor"><strong>R$ 10</strong><small>por aula</small></div>
+      </li>
+    </ul>
+    <div class="fim">
+      <a class="btn" href="https://wa.me/5583987865507?text=Oi%21%20Quero%20saber%20mais%20sobre%20os%20planos%202027%20da%20WS%20Funcional.">Chamar no WhatsApp</a>
+      <p>Ficou com dúvida? O número é (83)&nbsp;98786-5507.</p>
+    </div>
+  </div>
+</section>
+
+<section class="agenda" id="horarios">
+  <div class="wrap">
+    <h2>Horários e local</h2>
+    <dl>
+      <div><dt>Terça e quinta</dt><dd>19h <span>e</span> 20h</dd></div>
+      <div><dt>Sábado</dt><dd>6h</dd></div>
+    </dl>
+    <div class="local">
+      <p>Estacionamento do Fórum de Mangabeira</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=F%C3%B3rum%20de%20Mangabeira%2C%20Jo%C3%A3o%20Pessoa">Abrir no mapa</a>
+    </div>
+  </div>
+</section>
+
+<section class="turma">
+  <header class="wrap">
+    <h2>Aqui ninguém treina sozinho</h2>
+    <p>Tapete no chão, som ligado e a turma inteira junta até a última série.</p>
+  </header>
+  <p class="wrap dica">Arraste as fotos para o lado e veja todo mundo.</p>
+  <div class="pan" tabindex="0" role="group" aria-label="Foto da turma na praça"><img src="turma-praca.jpg" width="2200" height="1326" alt="Turma da WS Funcional em uma área aberta, sob céu azul, com a bandeira da equipe e um pneu de treino"></div>
+  <div class="pan" tabindex="0" role="group" aria-label="Foto da turma ao lado da tenda"><img src="turma-tenda.jpg" width="2200" height="1466" alt="Turma da WS Funcional ao lado da tenda da equipe, com tapetes de treino no chão"></div>
+</section>
+
+<section class="lema">
+  <div class="wrap">
+    <img src="caveira.png" width="909" height="1099" alt="Emblema Funcional WS: caveira mordendo uma barra, com a frase Normalize o desconforto">
+    <div>
+      <h2>Seu lugar na próxima foto</h2>
+      <p>Comece por uma aula avulsa de R$&nbsp;10 ou escolha seu plano. Chame a gente no WhatsApp e venha treinar.</p>
+      <a class="btn" href="https://wa.me/5583987865507?text=Oi%21%20Quero%20come%C3%A7ar%20a%20treinar%20na%20WS%20Funcional.">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <img src="logo.png" width="732" height="207" alt="WS Funcional">
+  <span>WhatsApp <a href="https://wa.me/5583987865507?text=Oi%21">(83)&nbsp;98786-5507</a></span>
+  <span>Instagram <a href="https://www.instagram.com/_wsfuncionall/">@_wsfuncionall</a></span>
+</div></footer>
+<script>
+{
+  // No celular, as fotos panorâmicas começam centralizadas
+  const centro=()=>document.querySelectorAll('.pan').forEach(p=>p.scrollLeft=(p.scrollWidth-p.clientWidth)/2);
+  addEventListener('load',centro);
+}
+</script>
+</body>
+</html>
