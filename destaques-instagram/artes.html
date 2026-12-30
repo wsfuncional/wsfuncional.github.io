@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><title>Destaques do Instagram: WS Funcional</title>
+<style>
+@font-face{font-family:M;src:url(../carrossel-2027/fontes/montserrat-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:M;src:url(../carrossel-2027/fontes/montserrat-latin-wght-italic.woff2);font-weight:100 900;font-style:italic}
+*{box-sizing:border-box;margin:0}body{background:#333;font:500 44px/1.35 M;color:#fff}
+/* Stories 1080x1920: nada importante nos 250px de cima nem nos 300px de baixo */
+.s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;padding:270px 88px 0}
+.az{background:#0fa8df;color:#000}.c{color:#0fa8df}
+h1{font-style:italic;font-weight:900;letter-spacing:-.04em;line-height:.95;font-size:150px}
+h1 span{display:block;white-space:nowrap}
+.logo{width:270px;display:block}
+.sk{position:relative;isolation:isolate}.sk::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--f,#0fa8df);transform:skewX(-14deg)}
+/* capas */
+.capa{padding:0;display:grid;place-items:center}.capa svg{width:600px;height:600px}
+/* pessoas */
+.foto{position:absolute;left:0;top:0;width:1080px;height:1150px;object-fit:cover}
+.sombra{position:absolute;left:0;top:0;width:100%;height:260px;background:linear-gradient(#000a,#0000)}
+.nome{position:absolute;left:88px;top:1000px;color:#000;font:italic 900 116px/1 M;letter-spacing:-.04em}
+.nome span{display:table;padding:16px 44px 20px 36px;margin-left:16px}.nome span+span{margin-left:130px}
+.fatos{position:absolute;left:88px;right:88px;top:1326px;list-style:none;padding:0}
+.fatos li{padding:19px 0;border-top:3px solid #0fa8df;font-size:37px;line-height:1.28}.fatos li:first-child{border:0}.fatos b{font-weight:800}
+/* planos */
+.p{display:flex;justify-content:space-between;align-items:center;color:#fff;margin:0 26px 20px;padding:0 60px;height:180px;--f:#000}
+.p b{font-size:42px;font-weight:800;display:block;line-height:1.15}.p small{font-size:31px}
+.p strong{font:italic 900 80px/1 M;letter-spacing:-.04em;white-space:nowrap}
+.p.m{color:#000;height:240px;--f:#fff}.p.m strong{font-size:126px}.p.m b{font-size:46px}
+/* horários */
+.dia{font-weight:800;font-size:50px}.hora{font:italic 900 210px/1 M;letter-spacing:-.05em;color:#0fa8df;white-space:nowrap}
+.hora i{font-size:80px;color:#fff;letter-spacing:0;margin:0 14px}
+.tag{display:inline-block;color:#000;font:italic 900 58px/1.1 M;padding:24px 48px;margin-left:18px;letter-spacing:-.02em}
+.post{height:1350px;padding:84px 88px}
+</style>
+<!-- CAPAS -->
+<section class="s az capa" id="capa-1-quem-somos"><svg viewBox="0 0 100 100"><g transform="translate(9) skewX(-10)"><circle cx="68" cy="33" r="13"/><path d="M62 52h14q18 0 18 20v10H70V70q0-11-8-18z"/><circle cx="38" cy="29" r="16"/><path d="M28 51h20q18 0 18 20v11H10V71q0-20 18-20z"/></g></svg></section>
+<section class="s az capa" id="capa-2-localizacao"><svg viewBox="0 0 100 100"><path fill-rule="evenodd" d="M50 6c19 0 33 14 33 32 0 22-22 40-33 56C39 78 17 60 17 38 17 20 31 6 50 6zm0 19a14 14 0 1 0 0 28 14 14 0 0 0 0-28z"/></svg></section>
+<section class="s az capa" id="capa-3-horarios"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42"/><path d="M50 24v27l18 11" fill="none" stroke="#0fa8df" stroke-width="10"/></svg></section>
+<section class="s az capa" id="capa-4-planos"><svg viewBox="0 0 100 100"><g transform="translate(9) skewX(-10)"><path d="M18 14h16V6h32v8h16v80H18z"/><g fill="none" stroke="#0fa8df" stroke-width="7"><path d="M28 38l6 6 10-11M28 63l6 6 10-11M52 40h20M52 65h20"/></g><path d="M41 13h18v6H41z" fill="#0fa8df"/></g></svg></section>
+
+<!-- QUEM SOMOS -->
+<section class="s" id="quem-somos-1"><div style="position:relative;width:660px;margin:0 auto"><img src="logos/anel-tribal.png" style="display:block;width:660px"><img src="logos/hash.png" style="position:absolute;width:270px;left:192px;top:282px"></div>
+<h1 style="margin-top:58px;font-size:138px"><span>Mais que</span><span>treino,</span><span class="c">comunidade</span></h1>
+<p style="margin-top:36px;font-size:48px;max-width:860px">Treinos intensos e estruturados em João Pessoa, desde 2021.</p></section>
+
+<section class="s" id="quem-somos-2-william"><img class="foto" src="fotos/william.jpg"><div class="sombra"></div>
+<div class="nome"><span class="sk">William</span><span class="sk">Matheus</span></div>
+<ul class="fatos"><li><b>Um dos fundadores do WS</b>, com 6 anos de experiência no treinamento funcional</li><li>Formado pela UNINASSAU e pós-graduado em Fisiologia do Exercício e Prescrição de Treinamento pela CBEFIS</li><li>Certificações nível 1 e 2 do método Core 360°</li></ul></section>
+
+<section class="s" id="quem-somos-3-seedorf"><img class="foto" src="fotos/seedorf.jpg"><div class="sombra"></div>
+<div class="nome"><span class="sk">Seedorf</span><span class="sk">Marinho</span></div>
+<ul class="fatos"><li><b>Um dos fundadores do WS</b>, com 6 anos de experiência no treinamento funcional</li><li>Formado pela UNINASSAU e pós-graduado em Fisiologia do Exercício e Prescrição de Treinamento pela CBEFIS</li><li>Treinos dinâmicos e acessíveis, com foco em evolução física, saúde e constância</li></ul></section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="s" id="localizacao"><img class="logo" src="../logo.png">
+<h1 style="margin-top:50px;font-size:142px"><span>Fórum de</span><span class="c">Mangabeira</span></h1>
+<p style="margin-top:34px;font-size:46px">Av. Hilton Souto Maior, s/n<br>Mangabeira VII, João Pessoa</p>
+<svg viewBox="0 0 900 640" style="position:absolute;left:0;top:930px;width:1080px;height:768px;background:#0fa8df">
+<g fill="none" stroke="#000" stroke-linejoin="round">
+<g stroke-width="9" opacity=".45"><path d="M0 145L265 215Q350 235 390 195L470 110Q520 45 600 45H900M122 180V340M0 510H165M765 250V640M765 440H900M278 390V500M445 400V500M605 375V500"/></g>
+<g stroke-width="18"><path d="M125 360L184 508M203 553L228 640M216 520H686M900 130L700 305Q686 318 686 340V640"/><circle cx="195" cy="530" r="24"/></g>
+<path stroke-width="38" d="M-10 335L200 362L400 385Q500 390 580 350L680 295Q720 270 910 75"/></g>
+<g font-family="M" font-weight="700" font-size="24">
+<g transform="translate(28 118)"><text>Vista Alegre Park</text></g><text x="776" y="555">Multipel</text></g>
+<path fill="#fff" d="M430 118c43 0 74 31 74 72 0 50-49 88-74 172-25-84-74-122-74-172 0-41 31-72 74-72z"/>
+<image href="logos/hash.png" x="391" y="158" width="78" height="62"/>
+<g font-family="M" font-weight="800" font-size="27" fill="#000"><text x="520" y="160">Fórum Regional</text><text x="520" y="193">de Mangabeira</text></g>
+</svg></section>
+
+<!-- HORÁRIOS -->
+<section class="s" id="horarios"><img src="logos/emblema-tribal.png" style="display:block;width:560px;margin:-20px auto 0">
+<h1 style="margin-top:44px;font-size:128px"><span>Horários</span></h1>
+<p class="dia" style="margin-top:44px">Terça e quinta</p><p class="hora">19h<i>e</i>20h</p>
+<p class="dia" style="margin-top:40px">Sábado</p><p class="hora">6h</p></section>
+
+<!-- PLANOS -->
+<section class="s az" id="planos-1"><h1 style="font-size:142px"><span>Planos 2027</span></h1>
+<p style="margin:28px 0 54px;font-size:41px;white-space:nowrap">Valem a partir do primeiro treino do ano.</p>
+<div class="p sk m"><div><b>3 dias por<br>semana</b><small>12 aulas por mês</small></div><strong>R$ 80</strong></div>
+<div class="p sk"><div><b>Terça e quinta</b><small>8 aulas por mês</small></div><strong>R$ 65</strong></div>
+<div class="p sk"><div><b>Sábados</b><small>4 aulas por mês</small></div><strong>R$ 35</strong></div>
+<div class="p sk"><div><b>Aula avulsa</b><small>Sem mensalidade</small></div><strong>R$ 10</strong></div>
+<p style="margin-top:48px;font-size:44px;font-weight:700">Quanto mais dias você treina,<br>menos paga por aula.</p></section>
+
+<section class="s" id="planos-2"><img src="logos/caveira.png" style="display:block;height:760px;margin:0 auto">
+<h1 style="margin-top:64px;font-size:140px"><span>Escolha o</span><span class="c">seu plano</span></h1>
+<p style="margin:32px 0 36px;font-size:46px">Chame a gente no WhatsApp.</p>
+<div class="sk tag" style="font-size:66px">(83) 98786-5507</div></section>
+
+<!-- POST FIXADO -->
+<section class="s post" id="post-horarios"><img class="logo" src="../logo.png">
+<h1 style="margin-top:44px;font-size:124px"><span>Nosso horário</span></h1>
+<div style="display:flex;justify-content:space-between;margin-top:44px"><div><p class="dia" style="font-size:42px">Terça e quinta</p><p class="hora" style="font-size:158px">19h<i style="font-size:60px">e</i>20h</p></div><div><p class="dia" style="font-size:42px">Sábado</p><p class="hora" style="font-size:158px">6h</p></div></div>
+<p style="margin-top:34px;font-size:38px;font-weight:700">Fórum Regional de Mangabeira, João Pessoa</p>
+<img src="../turma-praca.jpg" style="position:absolute;left:0;bottom:0;width:1080px;height:560px;object-fit:cover;object-position:50% 78%"></section>
+</html>
