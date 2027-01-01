@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><title>Primeiro treino 2027: Reels e stories</title>
+<style>
+@font-face{font-family:A;src:url(base/anton.woff2)}
+*{box-sizing:border-box;margin:0}body{background:#01060c;color:#f4f6f7;font:400 40px/1 A;text-transform:uppercase;overflow:hidden}
+#pal{position:absolute;width:1080px;height:1920px;overflow:hidden}
+#bg{position:absolute;inset:0;background:url(base/fundo-vertical.png);transform-origin:50% 100%}
+.c{position:absolute;inset:0;display:none}.c>*{position:absolute}.b{color:#12abe2}
+.t{white-space:nowrap;left:60px;text-shadow:0 6px 22px #000a;transform-origin:0 50%}
+.f{left:0;width:1080px;overflow:hidden;border:solid #12abe2;border-width:5px 0;box-shadow:0 16px 50px #000a}.f img{position:absolute;max-width:none}
+.pl{left:84px;padding:20px 46px;color:#02101a;white-space:nowrap}.pl::before{content:"";position:absolute;inset:0;z-index:-1;transform:skewX(-14deg);background:#12abe2}
+.pl{isolation:isolate}.d{position:absolute;left:60px;white-space:nowrap}.d svg{position:absolute;left:-20px;overflow:visible}
+.logo{left:390px;top:255px;width:300px}#fl{position:absolute;inset:0;background:#fff}
+</style>
+<svg width="0" height="0" style="position:absolute"><filter id="r" x="-10%" y="-150%" width="120%" height="400%"><feTurbulence type="fractalNoise" baseFrequency=".04 .08" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="20"/></filter></svg>
+<div id="pal"><div id="bg"></div><canvas id="pt" width="1080" height="1920" style="position:absolute"></canvas>
+
+<!-- REELS: data-e entrada, data-b tempo (90 bpm, 20 quadros por tempo) -->
+<div class="c" id="gancho"><img class="logo" src="../logo.png">
+<div class="t" data-w="620" data-e="left" data-b="-9" style="top:385px">Qual vai ser a tua</div>
+<div class="t b" data-w="960" data-e="punch" data-b="-9" style="top:490px">desculpa?</div>
+<div style="left:140px;top:640px;width:800px;height:1000px;background:radial-gradient(closest-side,#12abe2bb,#12abe200)"></div>
+<div id="hom" style="left:-230px;top:-44px;transform-origin:770px 1500px"><img src="base/pessoa.png"></div>
+<svg id="ondas" width="260" height="420" style="left:850px;top:654px;overflow:visible" fill="none" stroke="#12abe2" stroke-width="13" filter="url(#r)"><path d="M55 120Q92 200 55 280"/><path d="M100 80Q158 200 100 320"/><path d="M145 40Q224 200 145 360"/></svg>
+<div style="left:0;right:0;bottom:0;height:760px;background:linear-gradient(#01060c00,#01060cf5 62%)"></div>
+<div class="t" data-w="830" data-e="up" data-b="2" style="top:1330px">Sábado tem treino.</div></div>
+
+<div class="c" id="lista"><img class="logo" src="../logo.png">
+<div class="d" data-b="4" style="top:470px">“Tá muito cedo.”</div><div class="d" data-b="6" style="top:735px">“Começo segunda.”</div>
+<div class="d" data-b="8" style="top:1000px">“Tô sem ritmo.”</div><div class="d" data-b="10" style="top:1265px">“Não tenho companhia.”</div></div>
+
+<!-- data-p: foto, largura, centro vertical (base 2000), x inicial, x final -->
+<div class="c" id="turma">
+<div class="f" data-b="12" data-p="1,2900,655,-150,-330" style="top:150px;height:640px"></div><div class="f" data-b="13" data-p="3,2700,715,-900,-720" style="top:1150px;height:640px"></div>
+<div class="f" data-b="14" data-p="4,2700,735,-1500,-1320" style="top:150px;height:640px"></div><div class="f" data-b="15" data-p="6,2800,745,-120,-300" style="top:1150px;height:640px"></div>
+<div class="f" data-b="16" data-p="2,2900,765,-900,-1080" style="top:150px;height:640px"></div><div class="f" data-b="17" data-p="5,2800,640,-1660,-1480" style="top:1150px;height:640px"></div>
+<div class="f" data-b="18" data-p="6,2800,745,-1620,-1480" style="top:150px;height:640px"></div><div class="f" data-b="19" data-p="1,2900,655,-1640,-1500" style="top:1150px;height:640px"></div>
+<div class="t" data-w="470" data-e="left" data-b="12" data-ate="16" style="top:812px">A turma</div><div class="t b" data-w="740" data-e="punch" data-b="14" data-ate="16" style="top:940px">te espera.</div>
+<div class="t" data-w="470" data-e="left" data-b="16" style="top:812px">Só falta</div><div class="t b" data-w="430" data-e="punch" data-b="17" style="top:958px">você.</div></div>
+
+<div class="c" id="fim"><img class="logo" src="../logo.png">
+<div class="t" data-w="960" data-e="left" data-b="20" style="top:375px">Primeiro treino do ano</div>
+<div class="t b" data-w="960" data-e="punch" data-b="20.5" style="top:490px">09/01</div>
+<div class="f" data-b="21" data-e="up" data-p="1,1180,655,-50,-50" style="top:1068px;height:310px"></div>
+<div class="t" data-w="620" data-e="left" data-b="22" style="top:930px">Sábado, 6h</div>
+<div class="t" data-w="750" data-e="up" data-b="23" style="top:1395px">Estacionamento do Fórum</div><div class="t b" data-w="460" data-e="up" data-b="23.3" style="top:1482px">Mangabeira • João Pessoa</div>
+<div class="pl" data-e="left" data-b="24.5" style="top:1550px;font-size:58px">Traz alguém contigo</div></div>
+
+<!-- STORIES -->
+<div class="c st" id="s3"><img class="logo" src="../logo.png"><div class="t" data-w="520" data-e="left" data-b=".3" style="top:390px">Faltam</div><div class="t b" data-w="900" data-e="punch" data-b="1" style="top:555px">3 dias.</div>
+<div class="f" data-b="2" data-e="up" data-p="4,1900,735,-500,-300" style="top:900px;height:420px"></div><div class="t" data-w="960" data-e="left" data-b="3" style="top:1345px">Já separou o tênis?</div></div>
+<div class="c st" id="s2"><img class="logo" src="../logo.png"><div class="t" data-w="520" data-e="left" data-b=".3" style="top:390px">Faltam</div><div class="t b" data-w="900" data-e="punch" data-b="1" style="top:555px">2 dias.</div>
+<div class="f" data-b="2" data-e="up" data-p="3,1900,715,-450,-250" style="top:900px;height:420px"></div><div class="t" data-w="960" data-e="left" data-b="3" style="top:1345px">Já chamou alguém?</div></div>
+<div class="c st" id="s1"><img class="logo" src="../logo.png"><div class="t" data-w="76" data-e="left" data-b=".3" style="top:400px">É</div><div class="t b" data-w="960" data-e="punch" data-b="1" style="top:585px">amanhã.</div>
+<div class="f" data-b="2" data-e="up" data-p="6,1900,745,-350,-550" style="top:900px;height:420px"></div><div class="t" data-w="820" data-e="left" data-b="3" style="top:1352px">6h a gente tá lá.</div></div>
+<div id="fl"></div></div>
+<script>
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-(1-x)**4,back=x=>1+2.2*(x-1)**3+1.2*(x-1)**2,$=i=>document.getElementById(i),BT=20;
+const rnd=(i,k)=>((Math.sin(i*k)*43758.5)%1+1)%1,P=[...Array(64)].map((_,i)=>[rnd(i+1,12.9)*1080,rnd(i+1,78.2)*1920,.8+rnd(i+1,3.7)*2,.2+rnd(i+1,5.3)*.6,rnd(i+1,9.1)*6]);
+function fit(e,w){e.style.fontSize='100px';e.style.fontSize=100*w/e.getBoundingClientRect().width+'px'}
+async function prep(){await document.fonts.load('40px A');
+ document.querySelectorAll('.st').forEach(s=>s.insertAdjacentHTML('beforeend','<div class="t b" data-w="640" data-e="up" data-b="3.6" style="top:1480px">Sábado, 09/01, 6h</div><div class="t" data-w="610" data-e="up" data-b="3.9" style="top:1572px">Estacionamento do Fórum, Mangabeira</div>'));
+ document.querySelectorAll('.c').forEach(c=>c.style.display='block');
+ document.querySelectorAll('[data-w]').forEach(e=>fit(e,+e.dataset.w));
+ document.querySelectorAll('.d').forEach(e=>{fit(e,Math.min(960,150*e.textContent.length*.47));const r=e.getBoundingClientRect(),h=r.height,w=r.width+40;
+  e.insertAdjacentHTML('beforeend',`<svg width="${w}" height="${h}" style="top:0" fill="none" stroke="#12abe2" stroke-width="17" filter="url(#r)"><path pathLength="1" stroke-dasharray="1" d="M5 ${h*.66}L${w-8} ${h*.5}"/><path pathLength="1" stroke-dasharray="1" d="M${w-20} ${h*.68}L${w*.3} ${h*.78}"/></svg>`)});
+ document.querySelectorAll('[data-p]').forEach(e=>{const p=e.dataset.p.split(',').map(Number),h=parseFloat(e.style.height);e.innerHTML=`<img src="fotos/turma-${p[0]}.jpg" style="width:${p[1]}px;top:${h/2-p[2]*p[1]/2000}px;left:${p[3]}px">`});
+ await Promise.all([...document.images].map(i=>i.decode()))}
+const CENAS=[['gancho',0],['lista',4],['turma',12],['fim',20]];
+function quadro(id,f){const g=f/BT,reels=id=='reels';let c=id,ini=0,fl=0;
+ if(reels)for(const[n,b]of CENAS)if(g>=b){c=n;ini=b}
+ document.querySelectorAll('.c').forEach(e=>e.style.display=e.id==c?'block':'none');
+ if(ini)fl=cl(.6-(f-ini*BT)*.13);
+ for(const e of $(c).querySelectorAll('[data-b]')){const b=+e.dataset.b,q=f-b*BT,ate=+(e.dataset.ate||99);
+  if(e.className=='d'){const p=cl(q/7),s=out(cl((q-BT)/7)),s2=out(cl((q-BT-5)/7));e.style.opacity=q<0?0:cl(q/3)*(1-.5*cl((q-BT-4)/8));
+   e.style.transform=`translateX(${(back(p)-1)*420}px)`;const L=e.querySelectorAll('path');L[0].style.strokeDashoffset=1-s;L[1].style.strokeDashoffset=1-s2;L[0].style.opacity=s>0?1:0;L[1].style.opacity=s2>0?1:0;if(q>=BT)fl=Math.max(fl,cl(.14-(q-BT)*.04));continue}
+  if(e.dataset.p){const p=e.dataset.p.split(',').map(Number),k=e.firstChild;k.style.left=p[3]+(p[4]-p[3])*cl(q/(c=='turma'?60:150))+'px';k.style.filter=`brightness(${1+.9*cl(1-q/5)})`}
+  let t='';const n=e.dataset.e;if(n=='left')t=`translateX(${(back(cl(q/10))-1)*480}px)`;if(n=='punch')t=`scale(${1+.35*(1-back(cl(q/8)))})`;if(n=='up')t=`translateY(${(1-out(cl(q/10)))*90}px)`;
+  e.style.transform=t;e.style.opacity=q<0||g>=ate?0:n?cl((q+1)/4):1}
+ const pulso=reels&&g>=4&&g<20?Math.exp(-(f%40)/5):0;$('bg').style.transform=`scale(${1.15+.03*pulso+f*.00006})`;
+ if(c=='gancho'){const z=f%40;$('hom').style.transform=`scale(${1+f*.0006})`;[...$('ondas').children].forEach((e,i)=>e.style.opacity=f<2?1:cl((z-i*4)/3)*(1-cl((z-26)/9)))}
+ $('fl').style.opacity=fl;
+ const x=$('pt').getContext('2d');x.clearRect(0,0,1080,1920);x.fillStyle='#cfefff';for(const[a,b,s,o,k]of P){x.globalAlpha=o*(.6+.4*Math.sin(f/14+k));x.beginPath();x.arc(a+14*Math.cos(f/40+k),((b-f*.5*s)%1920+1920)%1920,s,0,7);x.fill()}
+}
+</script></html>
