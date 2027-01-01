@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><title>Slides animados do app</title>
+<style>
+@font-face{font-family:A;src:url(base/anton.woff2)}
+@font-face{font-family:M;src:url(../carrossel-2027/fontes/montserrat-latin-wght-normal.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0}body{background:#000;color:#f4f6f7;font:400 40px/1 A;text-transform:uppercase}
+.s{position:absolute;inset:0;width:1080px;height:1350px;overflow:hidden;background:url(base/fundo.png);display:none}
+.s>*{position:absolute}.c{color:#12abe2}
+.t{white-space:nowrap;left:52px;text-shadow:0 6px 18px #0009;transform-origin:0 50%}
+#pt,#fl,#dots{position:absolute;inset:0;pointer-events:none}#fl{background:#fff;z-index:9}#dots{z-index:8}
+.fone{width:500px;height:1080px;border:13px solid #16191c;border-radius:68px;background:#131313;overflow:hidden;box-shadow:0 0 0 3px #12abe2,0 30px 70px #000c,0 0 110px #12abe255}
+.fone img{width:100%;display:block}
+.it{left:52px;width:446px;height:96px;display:flex;align-items:center;padding-left:40px;font-size:40px;white-space:nowrap}
+.it::before{content:"";position:absolute;inset:0;z-index:-1;transform:skewX(-14deg);background:#04121dcc;border:2px solid #1c5a78}
+.it.on{color:#02101a}.it.on::before{background:#12abe2;border-color:#12abe2}
+.s .t,.s .it,.s .nota{z-index:1}.s svg{z-index:2}.nota{font:600 24px/1 M;text-transform:none;color:#b9c9d3}
+.app{font:500 27px/1.3 M;text-transform:none;color:#f1efe4;padding:70px 26px}
+.cx{background:#222;border:2px solid #383838;border-radius:24px;padding:26px 24px;margin-top:28px;position:relative}
+.bt{background:#c8f547;color:#111;border-radius:16px;font-weight:700;text-align:center;padding:22px 0;font-size:30px;margin-top:22px;white-space:nowrap}
+</style>
+<svg width="0" height="0" style="position:absolute"><filter id="r" x="-10%" y="-60%" width="120%" height="220%"><feTurbulence type="fractalNoise" baseFrequency=".045 .09" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="17"/></filter></svg>
+
+<!-- data-e = entrada (left, punch, up, right, wipe), data-f = quadro em que começa -->
+<section class="s" id="s1">
+<div class="t" data-e="left" data-f="8" style="top:200px;font-size:128px">Em 2027, o WS</div>
+<div class="t c" data-e="punch" data-f="20" style="top:336px;font-size:268px">tem app.</div>
+<div class="fone" data-e="right" data-f="32" data-flash style="left:534px;top:668px"><img data-pan="0,-150,60,175" src="../carrossel-2027/fitblox-hoje.webp"></div>
+<div class="it" data-e="left" data-f="46" style="top:700px">Agenda dos treinos</div>
+<div class="it" data-e="left" data-f="53" style="top:810px">Tuas presenças</div>
+<div class="it" data-e="left" data-f="60" style="top:920px">Avisa que vai</div>
+<div class="it on" data-e="left" data-f="70" style="top:1030px">Mensalidade no Pix</div>
+<div class="t" data-e="up" data-f="84" style="top:1172px;font-size:56px">Grátis pro aluno</div>
+<div class="t c" data-e="up" data-f="89" style="top:1242px;font-size:36px">iPhone e Android</div>
+<p class="nota" data-e="up" data-f="92" style="left:52px;top:1304px">Tela de exemplo do Fitblox</p></section>
+
+<section class="s" id="s2">
+<div class="t" data-e="left" data-f="8" style="top:200px;font-size:150px">Treinou?</div>
+<div class="t c" data-e="punch" data-f="20" style="top:366px;font-size:146px">Sobe no ranking.</div>
+<div class="fone" data-e="up" data-f="32" data-flash style="left:215px;top:564px;width:650px;height:1200px"><img data-pan="-760,-84,40,120" src="../carrossel-fitblox-2027/fitblox-rankings.webp"></div>
+<div data-e="up" data-f="0" data-still style="left:0;right:0;bottom:0;height:345px;background:linear-gradient(#01060c00,#01060c 30%)"></div>
+<div class="t" data-e="left" data-f="62" style="top:1080px;font-size:66px">Cada presença conta pontos.</div>
+<div class="t c" data-e="punch" data-f="76" style="top:1164px;font-size:94px">A turma toda no jogo.</div>
+<p class="nota" data-e="up" data-f="88" style="left:54px;top:1302px">Tela de exemplo do Fitblox, com nomes fictícios</p></section>
+
+<section class="s" id="s3">
+<div class="t" data-e="left" data-f="8" style="top:200px;font-size:150px">Mensalidade</div>
+<div class="t c" data-e="punch" data-f="20" style="top:366px;font-size:148px">no Pix, pelo app.</div>
+<div class="fone app" data-e="right" data-f="32" data-flash style="left:534px;top:620px"><b style="font-size:46px">Pagar</b><br><span style="color:#aaa89f">WS Funcional</span>
+<div class="cx"><b style="font-size:29px">Mensalidade de janeiro</b><p id="st" style="font-weight:700;margin-top:8px"></p><p style="font-size:62px;font-weight:700;line-height:1.35">R$ 80,00</p><div class="bt" id="bt">Pagar com Pix</div><i id="tap" style="position:absolute;left:50%;top:244px;width:120px;height:120px;margin:-60px;border-radius:50%;background:#fff"></i></div>
+</div>
+<svg data-f="112" data-draw style="left:552px;top:1000px" width="464" height="160"><ellipse cx="232" cy="80" rx="212" ry="62" fill="none" stroke="#12abe2" stroke-width="9" filter="url(#r)" pathLength="1" stroke-dasharray="1"/></svg>
+<div class="t" data-e="left" data-f="46" style="top:690px;font-size:84px">Abre o app.</div>
+<div class="t" data-e="left" data-f="56" style="top:800px;font-size:84px">Paga no Pix.</div>
+<div class="t c" data-e="punch" data-f="108" style="top:914px;font-size:100px">Confirmou.</div>
+<svg data-e="wipe" data-f="120" style="left:44px;top:1036px" width="450" height="60"><g filter="url(#r)" fill="none" stroke="#12abe2" stroke-width="9"><path d="M8 34 440 16M150 48 440 24"/></g></svg>
+<div class="t" data-e="up" data-f="126" style="top:1140px;font-size:50px;line-height:1.18">Sem precisar mandar<br>comprovante.</div>
+<p class="nota" data-e="up" data-f="92" style="left:54px;top:1302px">Imagem ilustrativa</p></section>
+
+<canvas id="pt" width="1080" height="1350"></canvas><svg id="dots" width="1080" height="1350"></svg><div id="fl"></div>
+<script>
+const N=180,TOTAL=9,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const out=x=>1-(1-x)**4,back=x=>1+2.2*(x-1)**3+1.2*(x-1)**2;
+// Barra de progresso do topo: bolinha n de TOTAL
+function dots(n){const st=240/(TOTAL-1);let h='';for(let i=0;i<TOTAL;i++){const x=420+i*st,on=i<n;
+ if(i<TOTAL-1)h+=`<path d="M${x+9} 158h${st-18}" stroke="${i<n-1?'#12abe2':'#43545f'}" stroke-width="3"/>`;
+ h+=`<circle cx="${x}" cy="158" r="${i==n-1?9:5}" fill="${on?'#12abe2':'#43545f'}"/>`}
+ document.getElementById('dots').innerHTML=h}
+const P=[...Array(46)].map((_,i)=>{const r=k=>((Math.sin(i*k)*43758.5)%1+1)%1;return{x:r(12.9)*1080,y:r(78.2)*1350,s:.8+r(3.7)*1.9,k:1+Math.floor(r(9.1)*2),a:.2+r(5.3)*.6}});
+function quadro(id,f){ // f 0..179; quadros 0-2 = arte pronta (capa), depois flash e remontagem
+ document.querySelectorAll('.s').forEach(s=>s.style.display=s.id==id?'block':'none');
+ const s=document.getElementById(id);if(s.firstChild!=pt)s.prepend(pt);const fim=f<3,g=fim?N+f:f;let fl=fim?0:cl(.62-(f-3)*.14);
+ for(const e of s.querySelectorAll('[data-e]')){if('still'in e.dataset)continue;
+  const d=+e.dataset.f,p=cl((g-d)/({left:11,right:13,punch:8,up:10,wipe:14}[e.dataset.e])),o=cl((g-d)/4);
+  let t='';switch(e.dataset.e){case'left':t=`translateX(${(back(p)-1)*520}px)`;break;case'right':t=`translateX(${(1-out(p))*640}px)`;break;
+   case'punch':t=`scale(${1+.35*(1-back(p))})`;break;case'up':t=`translateY(${(1-out(p))*90}px)`;break;
+   case'wipe':e.style.clipPath=`inset(-20px ${100-100*out(p)}% -20px 0)`}
+  e.style.opacity=g<d?0:o;e.style.transform=t;
+  if('flash'in e.dataset&&g>=d&&!fim)fl=Math.max(fl,cl(.26-(g-d)*.06))}
+ for(const e of s.querySelectorAll('[data-pan]')){const[a,b,i,j]=e.dataset.pan.split(',').map(Number),p=cl((g-i)/(j-i));e.style.transform=`translateY(${a+(b-a)*(p*p*(3-2*p))}px)`}
+ for(const e of s.querySelectorAll('[data-draw]')){const p=out(cl((g-e.dataset.f)/16));e.style.opacity=p>0?1:0;e.firstElementChild.style.strokeDashoffset=1-p}
+ if(id=='s3'){const pg=g>=104,tp=g-90;st.textContent=pg?'✓ Pagamento confirmado':'Em aberto';st.style.color=pg?'#9ccc74':'#f0905f';
+  bt.style.transform=`scale(${1-.06*Math.sin(Math.PI*cl(tp/10))})`;bt.textContent=pg?'✓ Pago':'Pagar com Pix';bt.style.background=pg?'#33402a':'#c8f547';bt.style.color=pg?'#b9e08f':'#111';
+  tap.style.opacity=tp<0||tp>14?0:.65*(1-tp/14);tap.style.transform=`scale(${.3+1.1*cl(tp/14)})`}
+ document.getElementById('fl').style.opacity=fl;
+ const c=document.getElementById('pt').getContext('2d');c.clearRect(0,0,1080,1350);
+ for(const q of P){const y=((q.y-q.k*40*Math.sin(2*Math.PI*f/N))%1350+1350)%1350;c.globalAlpha=q.a*(.6+.4*Math.sin(2*Math.PI*f/N*q.k+q.x));c.fillStyle='#cfefff';c.beginPath();c.arc(q.x+14*Math.cos(2*Math.PI*f/N+q.y),y,q.s,0,7);c.fill()}
+}
+</script></html>
