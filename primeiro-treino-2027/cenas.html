@@ -47,11 +47,11 @@
 
 <!-- STORIES -->
 <div class="c st" id="s3"><img class="logo" src="../logo.png"><div class="t" data-w="520" data-e="left" data-b=".3" style="top:390px">Faltam</div><div class="t b" data-w="900" data-e="punch" data-b="1" style="top:555px">3 dias.</div>
-<div class="f" data-b="2" data-e="up" data-p="4,1900,735,-500,-300" style="top:900px;height:420px"></div><div class="t" data-w="960" data-e="left" data-b="3" style="top:1345px">Já separou o tênis?</div></div>
+<div class="f" data-b="2" data-e="up" data-p="4,1900,735,-500,-300" style="top:900px;height:420px"></div><div class="f" data-b="7" data-p="1,2000,655,-100,-350" style="top:900px;height:420px"></div><div class="f" data-b="12" data-p="6,1900,745,-100,-300" style="top:900px;height:420px"></div><div class="f" data-b="17" data-p="3,1900,715,-300,-500" style="top:900px;height:420px"></div><div class="t" data-w="960" data-e="left" data-b="3" style="top:1345px">Já separou o tênis?</div></div>
 <div class="c st" id="s2"><img class="logo" src="../logo.png"><div class="t" data-w="520" data-e="left" data-b=".3" style="top:390px">Faltam</div><div class="t b" data-w="900" data-e="punch" data-b="1" style="top:555px">2 dias.</div>
-<div class="f" data-b="2" data-e="up" data-p="3,1900,715,-450,-250" style="top:900px;height:420px"></div><div class="t" data-w="960" data-e="left" data-b="3" style="top:1345px">Já chamou alguém?</div></div>
+<div class="f" data-b="2" data-e="up" data-p="3,1900,715,-450,-250" style="top:900px;height:420px"></div><div class="f" data-b="7" data-p="6,1900,745,-650,-450" style="top:900px;height:420px"></div><div class="f" data-b="12" data-p="1,2000,655,-700,-450" style="top:900px;height:420px"></div><div class="f" data-b="17" data-p="4,1900,735,-150,-350" style="top:900px;height:420px"></div><div class="t" data-w="960" data-e="left" data-b="3" style="top:1345px">Já chamou alguém?</div></div>
 <div class="c st" id="s1"><img class="logo" src="../logo.png"><div class="t" data-w="76" data-e="left" data-b=".3" style="top:400px">É</div><div class="t b" data-w="960" data-e="punch" data-b="1" style="top:585px">amanhã.</div>
-<div class="f" data-b="2" data-e="up" data-p="6,1900,745,-350,-550" style="top:900px;height:420px"></div><div class="t" data-w="820" data-e="left" data-b="3" style="top:1352px">6h a gente tá lá.</div></div>
+<div class="f" data-b="2" data-e="up" data-p="6,1900,745,-350,-550" style="top:900px;height:420px"></div><div class="f" data-b="7" data-p="4,1900,735,-600,-400" style="top:900px;height:420px"></div><div class="f" data-b="12" data-p="3,1900,715,-200,-400" style="top:900px;height:420px"></div><div class="f" data-b="17" data-p="1,2000,655,-200,-500" style="top:900px;height:420px"></div><div class="t" data-w="820" data-e="left" data-b="3" style="top:1352px">6h a gente tá lá.</div></div>
 <div id="fl"></div></div>
 <script>
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-(1-x)**4,back=x=>1+2.2*(x-1)**3+1.2*(x-1)**2,$=i=>document.getElementById(i),BT=20;
@@ -73,9 +73,10 @@ function quadro(id,f){const g=f/BT,reels=id=='reels';let c=id,ini=0,fl=0;
  for(const e of $(c).querySelectorAll('[data-b]')){const b=+e.dataset.b,q=f-b*BT,ate=+(e.dataset.ate||99);
   if(e.className=='d'){const p=cl(q/7),s=out(cl((q-BT)/7)),s2=out(cl((q-BT-5)/7));e.style.opacity=q<0?0:cl(q/3)*(1-.5*cl((q-BT-4)/8));
    e.style.transform=`translateX(${(back(p)-1)*420}px)`;const L=e.querySelectorAll('path');L[0].style.strokeDashoffset=1-s;L[1].style.strokeDashoffset=1-s2;L[0].style.opacity=s>0?1:0;L[1].style.opacity=s2>0?1:0;if(q>=BT)fl=Math.max(fl,cl(.14-(q-BT)*.04));continue}
-  if(e.dataset.p){const p=e.dataset.p.split(',').map(Number),k=e.firstChild;k.style.left=p[3]+(p[4]-p[3])*cl(q/(c=='turma'?60:150))+'px';k.style.filter=`brightness(${1+.9*cl(1-q/5)})`}
+  if(e.dataset.p){const p=e.dataset.p.split(',').map(Number),k=e.firstChild;k.style.left=p[3]+(p[4]-p[3])*cl(q/(c=='turma'?60:115))+'px';k.style.filter=`brightness(${1+.9*cl(1-q/5)})`}
   let t='';const n=e.dataset.e;if(n=='left')t=`translateX(${(back(cl(q/10))-1)*480}px)`;if(n=='punch')t=`scale(${1+.35*(1-back(cl(q/8)))})`;if(n=='up')t=`translateY(${(1-out(cl(q/10)))*90}px)`;
   e.style.transform=t;e.style.opacity=q<0||g>=ate?0:n?cl((q+1)/4):1}
+ if(c[0]=='s')for(const b of[7,12,17]){const q=f-b*BT;if(q>=0&&q<40)$(c).querySelector('[data-e=punch]').style.transform=`scale(${1+.045*Math.exp(-q/6)})`}
  const pulso=reels&&g>=4&&g<20?Math.exp(-(f%40)/5):0;$('bg').style.transform=`scale(${1.15+.03*pulso+f*.00006})`;
  if(c=='gancho'){const z=f%40;$('hom').style.transform=`scale(${1+f*.0006})`;[...$('ondas').children].forEach((e,i)=>e.style.opacity=f<2?1:cl((z-i*4)/3)*(1-cl((z-26)/9)))}
  $('fl').style.opacity=fl;
